@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adam Avidan | Actor</title>
+<meta name="description" content="Adam Avidan – Israeli actor, director and content creator based in Tel Aviv. Showreels, films, gallery, resume and contact.">
+<meta property="og:title" content="Adam Avidan | Actor">
+<meta property="og:description" content="Israeli actor, director and content creator based in Tel Aviv.">
+<meta property="og:image" content="https://adamavidan.com/images/hero-poster.jpg">
+<link rel="icon" href="images/hero-sm.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Krona+One&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EDECEA; --paper:#F7F6F4; --ink:#1F1F1F; --mute:#6E6C69;
+  --line:#1F1F1F; --mist:#B9C6C9; --clay:#B4653E;
+  --wide:'Krona One',sans-serif; --body:'Jost',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+@media (min-width:1500px){html{font-size:18px}}
+@media (min-width:1900px){html{font-size:20px}}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-weight:300;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wide{font-family:var(--wide);text-transform:uppercase;letter-spacing:.32em;font-weight:400}
+
+/* ---------- top bar ---------- */
+.bar{position:fixed;inset:0 0 auto;z-index:60;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 4vw;background:rgba(247,246,244,.0);transition:background .35s,box-shadow .35s}
+.bar.solid{background:#F7F6F4;backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.bar .soc{display:flex;gap:16px}
+.bar .soc a{width:18px;height:18px;opacity:.75;transition:opacity .2s;color:#fff}
+.bar.solid .soc a{color:var(--ink)}
+.bar .soc a:hover{opacity:1}
+.bar svg{width:100%;height:100%;fill:currentColor}
+.bar nav{display:flex;gap:34px;position:absolute;left:50%;transform:translateX(-50%)}
+.bar nav a{font-family:var(--wide);font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:#fff;opacity:.85;position:relative;padding:4px 0}
+.bar.solid nav a{color:var(--ink)}
+.bar nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:currentColor;transition:right .3s}
+.bar nav a:hover::after,.bar nav a.on::after{right:0}
+.quick{display:none;gap:22px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.quick a{font-family:var(--wide);font-size:.5rem;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:#fff;opacity:.9}
+.bar.solid .quick a{color:var(--ink)}
+.bar.open .quick{visibility:hidden}
+.burger{display:none;width:30px;height:20px;position:relative;background:none;border:0;cursor:pointer}
+.burger span{position:absolute;left:0;right:0;height:1.5px;background:#fff;transition:.3s}
+.bar.solid .burger span{background:var(--ink)}
+.burger span:nth-child(1){top:0}.burger span:nth-child(2){top:9px}.burger span:nth-child(3){top:18px}
+
+/* ---------- side dots ---------- */
+.dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:55;display:flex;flex-direction:column;gap:14px;padding:14px 9px;border-radius:20px;background:rgba(247,246,244,.7);backdrop-filter:blur(6px);transition:opacity .4s}
+.dots.light{background:rgba(0,0,0,.25)}
+.dots.hide{opacity:0;pointer-events:none}
+.dots a{width:9px;height:9px;border-radius:50%;background:var(--ink);opacity:.35;transition:.3s;position:relative}
+.dots a.on{opacity:1;transform:scale(1.35);box-shadow:0 0 0 3px var(--bg)}
+.dots a span{position:absolute;right:20px;top:50%;transform:translateY(-50%);font-family:var(--wide);font-size:.5rem;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:.25s}
+.dots a:hover span{opacity:.8}
+.dots.light a{background:#fff}
+
+/* ---------- outlined title box ---------- */
+.tbox{display:block;max-width:none;width:auto}
+.tbox h2{font-family:var(--wide);font-weight:400;font-size:clamp(1.15rem,2vw,1.6rem);line-height:1.45;letter-spacing:.3em;text-transform:uppercase}
+
+section{position:relative;scroll-margin-top:64px}
+.hero{scroll-margin-top:0}
+.wrap{max-width:min(1500px,100%);margin:0 auto;padding:0 6vw}
+
+/* ---------- hero ---------- */
+.hero{height:100vh;min-height:620px;overflow:hidden;color:#fff;background:#000}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:48% 30%;transform:scale(1.06);animation:settle 2.4s cubic-bezier(.2,.7,.2,1) forwards;opacity:.75}
+@keyframes settle{to{transform:scale(1)}}
+.hero video.loop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:48% 30%;opacity:0;transition:opacity 1.2s}
+.hero video.loop.ready{opacity:.75}
+.hero .grain{position:absolute;inset:-50%;z-index:1;pointer-events:none;background:url(images/grain.png) repeat;background-size:220px;opacity:.13;mix-blend-mode:overlay;animation:grain .9s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}17%{transform:translate(-6%,4%)}33%{transform:translate(5%,-7%)}50%{transform:translate(-8%,-3%)}67%{transform:translate(7%,6%)}83%{transform:translate(-3%,8%)}100%{transform:translate(0,0)}}
+@media (prefers-reduced-motion:reduce){.hero .grain{animation:none}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.08) 55%,rgba(0,0,0,0) 100%)}
+.hero .name{position:absolute;z-index:2;left:5vw;bottom:5vh}
+.hero h1{font-family:var(--wide);font-weight:400;font-size:clamp(2.2rem,4.6vw,4.6rem);letter-spacing:.32em;line-height:1.25;text-transform:uppercase}
+.hero h1 span{display:block;opacity:0;transform:translateY(18px);animation:up 1s .3s forwards}
+.hero h1 span+span{animation-delay:.5s}
+.hero .role{margin-top:22px;font-family:var(--wide);font-size:clamp(.6rem,1vw,.78rem);letter-spacing:.55em;opacity:0;animation:up 1s .8s forwards}
+@keyframes up{to{opacity:.95;transform:none}}
+.hero .cue{position:absolute;z-index:2;left:50%;bottom:30px;transform:translateX(-50%);font-family:var(--wide);font-size:.5rem;letter-spacing:.4em;text-decoration:none;color:#fff;opacity:.75;display:flex;flex-direction:column;align-items:center;gap:10px}
+.hero .cue i{width:1px;height:46px;background:#fff;animation:drip 2s infinite;transform-origin:top}
+@keyframes drip{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+/* ---------- about ---------- */
+.about{min-height:100vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:#222}
+.about{background:#151515}
+.about .bg{position:absolute;top:0;right:0;left:auto;width:68%;height:115%;object-fit:cover;object-position:50% 12%;filter:grayscale(1);will-change:transform}
+.about::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#151515 32%,rgba(21,21,21,.55) 45%,rgba(0,0,0,0) 62%);z-index:1}
+.about .inner{position:relative;z-index:2;margin-right:auto;width:min(470px,86vw);margin-left:8vw;padding:110px 0}
+.about .tbox{color:#fff;margin-bottom:30px;max-width:240px}
+.about p{font-size:.9rem;line-height:1.75;margin-bottom:12px;text-shadow:0 1px 14px rgba(0,0,0,.35)}
+.btn{display:inline-block;margin-top:20px;padding:14px 34px;border:1.5px solid currentColor;font-family:var(--wide);font-size:.56rem;letter-spacing:.3em;text-transform:uppercase;text-decoration:none;background:none;color:inherit;cursor:pointer;transition:.3s}
+.btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.about .btn:hover{background:#fff;color:var(--ink);border-color:#fff}
+
+/* ---------- reels ---------- */
+.reels{padding:80px 0 70px}
+.head{display:flex;flex-direction:column;align-items:flex-start;gap:22px;margin-bottom:36px}
+.head .note{background:var(--mist);padding:34px 36px;font-family:var(--wide);font-size:.62rem;letter-spacing:.22em;line-height:2.1;text-transform:uppercase;width:min(380px,100%);flex:0 0 auto}
+.head .note b{display:block;font-weight:400;font-size:.95rem;letter-spacing:.3em;margin-bottom:6px}
+.laurels{display:flex;flex-wrap:nowrap;justify-content:center;align-items:center;gap:clamp(6px,2.6vw,36px);margin:0 auto 40px;max-width:1100px}
+.laurels img{height:clamp(24px,5.8vw,66px);width:auto;min-width:0;flex:0 1 auto;object-fit:contain;opacity:.82;transition:opacity .3s}
+.laurels img:hover{opacity:1}
+@media (max-width:600px){.laurels{margin-bottom:40px}}
+.head .note a{text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s}
+.head .note a:hover{border-color:currentColor}
+.fun{margin-top:64px;scroll-margin-top:90px}
+.fun-title{font-family:var(--wide);font-weight:400;font-size:clamp(.95rem,1.6vw,1.2rem);letter-spacing:.3em;text-transform:uppercase;margin-bottom:24px}
+.fun-grid{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;scroll-behavior:smooth}
+.fun-grid::-webkit-scrollbar{display:none}
+.fun-grid>*{flex:0 0 clamp(250px,31%,380px);scroll-snap-align:start}
+.fun-grid>.vert{flex-basis:clamp(150px,17%,210px)}
+.fun-arrows{padding:0;margin-top:18px;justify-content:center}
+.fun-arrows button{width:44px;height:44px;font-size:1.05rem}
+.fun-grid .label{font-size:.52rem}
+.fun-grid .play{width:58px;height:58px}
+.fun-grid .play svg{width:16px}
+.fun-grid .player.vertical{aspect-ratio:9/16}
+.slot{aspect-ratio:16/9;border:1.5px dashed rgba(0,0,0,.25);display:grid;place-items:center;font-family:var(--wide);font-size:.5rem;letter-spacing:.3em;color:var(--mute);text-transform:uppercase}
+@media (max-width:520px){.fun-grid>*{flex-basis:78%}.fun-grid>.vert{flex-basis:46%}}
+.reel-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.reel .label{display:flex;justify-content:space-between;font-family:var(--wide);font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;margin-top:16px}
+.reel .label small{font-family:var(--body);letter-spacing:.1em;color:var(--mute);font-size:.8rem}
+.player{position:relative;aspect-ratio:16/9;background:#000;cursor:pointer;overflow:hidden}
+.player img{width:100%;height:100%;object-fit:cover;transition:transform .8s,opacity .4s;opacity:.85}
+.player:hover img{transform:scale(1.04);opacity:1}
+.player .play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border:1.5px solid #fff;border-radius:50%;display:grid;place-items:center;transition:.3s}
+.player:hover .play{background:#fff}
+.player .play svg{width:22px;fill:#fff;margin-left:4px;transition:.3s}
+.player:hover .play svg{fill:var(--ink)}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* ---------- films ---------- */
+.films{padding:10px 0 60px}
+.posters{display:grid;grid-template-columns:repeat(2,auto);justify-content:center;column-gap:4vw;row-gap:0;margin-top:10px}
+.film{position:relative}
+.film{width:clamp(150px,17vw,320px);margin-bottom:56px;display:grid;grid-row:span 4;grid-template-rows:subgrid;align-content:start}
+.film .tags{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:12px}
+.film .tags .tag{margin-top:0}
+.film h3 .role{display:block;margin-top:8px;opacity:.6;font-size:.5rem;font-family:var(--wide);font-size:.56rem;letter-spacing:.25em;text-transform:uppercase;color:var(--ink);padding:2px 0}
+@media (max-width:900px){.posters{column-gap:20px}.film{width:min(230px,calc((88vw - 20px) / 2));margin-bottom:44px}.film h3{font-size:.6rem;letter-spacing:.18em}.film p{font-size:.85rem}.film .tag{font-size:.42rem;letter-spacing:.15em;padding:5px 8px}}
+.film .pic{overflow:hidden;background:#000;box-shadow:0 24px 50px -28px rgba(0,0,0,.5)}
+.film img{width:100%;aspect-ratio:5/7;height:auto;object-fit:cover;object-position:50% 50%;transition:transform 1s}
+.film .pic{align-self:start}
+.film:hover img{transform:scale(1.03)}
+.film h3{font-family:var(--wide);font-weight:400;font-size:.72rem;line-height:1.7;letter-spacing:.25em;text-transform:uppercase;margin-top:24px}
+.film p{color:var(--mute);font-size:.95rem;margin-top:6px}
+.film .tag{display:inline-block;margin-top:12px;padding:6px 12px;background:var(--ink);color:#fff;font-family:var(--wide);font-size:.5rem;letter-spacing:.25em;text-transform:uppercase}
+
+
+/* ---------- gallery ---------- */
+.gallery{padding:70px 0;background:var(--paper)}
+.gallery .head{margin-bottom:30px}
+.track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 6vw 26px;scrollbar-width:none;cursor:grab}
+.track::-webkit-scrollbar{display:none}
+.track button{flex:0 0 auto;height:min(72vh,640px);aspect-ratio:2/3;border:0;padding:0;background:#ddd;scroll-snap-align:center;overflow:hidden;cursor:zoom-in}
+.track img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.track button:hover img{transform:scale(1.04)}
+.arrows{display:flex;gap:14px;justify-content:center;padding:0 6vw}
+.arrows button{width:44px;height:44px;border:1.5px solid var(--ink);background:none;cursor:pointer;font-size:1.3rem;transition:.25s;color:var(--ink)}
+.arrows button:hover{background:var(--ink);color:#fff}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(15,15,15,.96);display:none;align-items:center;justify-content:center}
+.lightbox.open{display:flex}
+.lightbox img{max-width:92vw;max-height:90vh;object-fit:contain}
+.lb{position:absolute;background:none;border:0;color:#fff;font-size:2.2rem;padding:18px;cursor:pointer;opacity:.7}
+.lb:hover{opacity:1}
+.lb.x{top:6px;right:14px}.lb.p{left:8px}.lb.n{right:8px}
+.lb-count{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);color:#fff;font-family:var(--wide);font-size:.55rem;letter-spacing:.3em;opacity:.6}
+
+/* ---------- work / resume ---------- */
+.work{padding:80px 0}
+.work-grid{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:6vw;align-items:start}
+.work .side .btn{display:block;text-align:center;max-width:260px;margin-top:22px}
+.acc{display:flex;flex-direction:column;gap:18px}
+.acc details{border:1.5px solid var(--ink);background:transparent;transition:background .3s}
+.acc details[open]{background:var(--paper)}
+.acc summary{list-style:none;cursor:pointer;padding:26px 30px;font-family:var(--wide);font-size:.66rem;letter-spacing:.32em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:center}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"+";font-family:var(--body);font-size:1.4rem;font-weight:300;transition:transform .3s}
+.acc details[open] summary::after{transform:rotate(45deg)}
+.acc ul{list-style:none;padding:0 30px 26px}
+.acc li{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-top:1px solid rgba(0,0,0,.1);font-size:1rem}
+.acc li span{color:var(--mute);text-align:right;font-size:.92rem}
+.acc li b{font-weight:500}
+
+/* ---------- contact ---------- */
+.contact{padding:80px 0 90px;background:var(--paper)}
+.stage{position:relative;max-width:1100px;margin:0 auto;padding:0 6vw}
+.stage .photo{width:min(clamp(460px,32vw,620px),100%);margin:0 auto;position:relative;container-type:inline-size}
+.stage .photo img{width:100%;aspect-ratio:2/3;object-fit:cover;filter:grayscale(1)}
+.git{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);padding:0 4%;text-align:center;white-space:nowrap;font-family:var(--wide);font-weight:400;font-size:6.6cqw;letter-spacing:.26em;text-transform:uppercase;color:#fff;mix-blend-mode:difference;pointer-events:none}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin-top:50px}
+.cgrid h3{font-family:var(--wide);font-weight:400;font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;margin-bottom:18px}
+.cgrid p{margin-bottom:6px}
+.cgrid a{text-decoration:none;border-bottom:1px solid rgba(0,0,0,.25)}
+.cgrid a:hover{border-color:var(--ink)}
+.csoc{display:flex;gap:14px;margin-top:26px}
+.csoc a{width:44px;height:44px;border:1.5px solid var(--ink)!important;display:grid;place-items:center;transition:.25s}
+.csoc a:hover{background:var(--ink);color:#fff}
+.csoc svg{width:17px;height:17px;fill:currentColor}
+form{display:flex;flex-direction:column}
+form label{font-family:var(--wide);font-size:.52rem;letter-spacing:.3em;text-transform:uppercase;margin-top:18px}
+form input,form textarea{font:inherit;font-size:1rem;border:0;border-bottom:1.5px solid var(--ink);background:transparent;padding:10px 0;color:var(--ink);outline:none}
+form textarea{min-height:110px;resize:vertical}
+form input:focus,form textarea:focus{border-bottom-width:3px}
+form .btn{align-self:flex-end;margin-top:28px}
+
+footer{background:var(--ink);color:#bbb;padding:38px 6vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-family:var(--wide);font-size:.5rem;letter-spacing:.3em;text-transform:uppercase}
+footer a{text-decoration:none;color:#fff}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- mobile ---------- */
+@media (max-width:900px){
+  .bar,.bar.solid{backdrop-filter:none;-webkit-backdrop-filter:none}
+  .bar.solid{background:#F7F6F4}
+  .bar nav{left:0;position:fixed;top:0;width:100vw;height:100vh;height:100dvh;background:var(--paper);flex-direction:column;align-items:center;justify-content:center;gap:34px;opacity:0;visibility:hidden;transform:translateY(-24px);transition:opacity .35s,transform .35s,visibility 0s .35s}
+  .bar nav a{color:var(--ink)!important;font-size:.85rem}
+  .bar.open nav{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .35s,visibility 0s}
+  .burger{display:block;z-index:70}
+  .quick{display:flex}
+  .bar.open .burger span{background:var(--ink)}
+  .bar.open .burger span:nth-child(1){top:9px;transform:rotate(45deg)}
+  .bar.open .burger span:nth-child(2){opacity:0}
+  .bar.open .burger span:nth-child(3){top:9px;transform:rotate(-45deg)}
+  .dots{display:none}
+  .hero .name{left:7vw;top:auto;bottom:11vh;transform:none}
+  .hero::after{background:linear-gradient(0deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 60%)}
+  .about{display:block;min-height:100vh}
+  .about .inner{margin:0 auto;padding:58vh 0 70px;width:min(86vw,560px)}
+  .about .bg{width:100%;top:-7vh;height:calc(100% + 7vh);object-position:50% 40%;transform:none!important}
+  .about::before{background:linear-gradient(180deg,rgba(0,0,0,0) 0,rgba(0,0,0,0) calc(58vh - 160px),rgba(0,0,0,.68) calc(58vh + 10px),rgba(0,0,0,.85) 100%)}
+  .head,.work-grid,.cgrid{grid-template-columns:1fr;gap:22px}
+  .head{flex-direction:column;align-items:flex-start}
+  .reel-grid{grid-template-columns:1fr}
+  .track button{height:62vh}
+
+}
+@media (max-width:520px){.quick{gap:12px;position:static;transform:none;margin-left:auto;margin-right:14px}.quick a{font-size:.44rem;letter-spacing:.14em}.bar .soc{gap:12px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 span,.hero .role{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <div class="soc">
+    <a href="https://www.instagram.com/adamavidan/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg></a>
+    <a href="https://www.facebook.com/adam.avidan.9" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 10-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0024 12z"/></svg></a>
+    <a href="https://www.youtube.com/watch?v=ByhdHvsJESI" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2 31 31 0 000 12a31 31 0 00.5 5.8 3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1A31 31 0 0024 12a31 31 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
+  </div>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reels">Showreel</a>
+    <a href="#films">Films</a>
+    <a href="#work">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="quick"><a href="#gallery">Gallery</a><a href="#work">Resume</a><a href="#contact">Contact</a></div>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<div class="dots" id="dots"></div>
+
+<!-- HERO -->
+<section class="hero" id="home" data-dot="Home" data-light>
+  <img src="images/hero-poster.jpg?v=4" alt="Adam Avidan">
+  <video class="loop" autoplay muted loop playsinline preload="auto" poster="images/hero-poster.jpg?v=4" aria-hidden="true">
+    <source src="videos/hero.mp4?v=4" type="video/mp4">
+  </video>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="name">
+    <h1><span>Adam</span><span>Avidan</span></h1>
+  </div>
+  <a href="#about" class="cue" aria-label="Scroll down"><i></i></a>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about" data-dot="About" data-light>
+  <img class="bg" src="images/about.jpg" alt="" data-parallax>
+  <div class="inner">
+    <div class="tbox rv"><h2>About</h2></div>
+    <div class="rv">
+      <p>Hey, I’m Adam Avidan – an Israeli actor, director, and content creator based in Tel Aviv. Born to immigrant parents from Bulgaria and Morocco, I grew up between Israel and the U.S., which gave me a unique cultural perspective I bring into every story I tell.</p>
+      <p>My passion for acting started in high school, but I hit pause to serve nearly five years in an elite IDF special forces unit. After my service, I studied the art of acting at the Nissan Nativ Acting Studio and began my journey into the industry.</p>
+      <p>Today, I work as an actor across theater, film, and television—while also directing creative projects and collaborating with brands as a content creator.</p>
+      <p>I’m fluent in Hebrew and English, and bring intensity, versatility, and emotional depth to everything I do. When I’m not on set or on stage, you’ll probably find me skydiving or surfing—two of my favorite ways to stay grounded.</p>
+      <a href="#work" class="btn">View resume</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery" data-dot="Gallery">
+  <div class="wrap">
+    <div class="head" style="grid-template-columns:minmax(0,440px) 1fr">
+      <div class="tbox rv"><h2>Gallery</h2></div>
+    </div>
+  </div>
+  <div class="track" id="track"></div>
+  <div class="arrows"><button id="prev" aria-label="Previous">&#8592;</button><button id="next" aria-label="Next">&#8594;</button></div>
+</section>
+
+<!-- SHOWREELS -->
+<section class="reels" id="reels" data-dot="Showreel">
+  <div class="wrap">
+    <div class="head">
+      <div class="tbox rv"><h2>Showreel</h2></div>
+      <div class="note rv"><b>Watch</b><a href="#reels">Cinema &amp; TV reel</a><br><a href="#reels">Commercial reel</a></div>
+    </div>
+    <div class="reel-grid">
+      <div class="reel rv">
+        <div class="player" data-yt="ByhdHvsJESI" role="button" aria-label="Play cinema showreel">
+          <img src="images/thumb-cinema-reel-v2.jpg" alt="Adam Avidan – cinema showreel" loading="lazy">
+          <div class="play"><svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg></div>
+        </div>
+        <div class="label">Cinema &amp; TV</div>
+      </div>
+      <div class="reel rv">
+        <div class="player" data-yt="eQJQTbdjt6M" role="button" aria-label="Play commercial showreel">
+          <img src="images/thumb-commercial-reel-v2.jpg" alt="Adam Avidan – commercial showreel" loading="lazy">
+          <div class="play"><svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg></div>
+        </div>
+        <div class="label">Commercials</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FILMS -->
+<section class="films" id="films" data-dot="Films">
+  <div class="wrap">
+    <div class="head">
+      <div class="tbox rv"><h2>Selected Films</h2></div>
+      <div class="note rv"><b>On screen</b>Features, shorts &amp; television</div>
+    </div>
+    <div class="posters">
+      <article class="film rv">
+        <div class="pic"><img src="images/poster-toms-2nd-suicide.jpg" alt="Tom's 2nd Suicide – poster" loading="lazy"></div>
+        <h3>Tom's 2nd Suicide<span class="role">Lead role</span></h3>
+        <p>A film by Karni Haneman</p>
+        <div class="tags"><span class="tag">BAFICI 26 · Official Competition</span></div>
+      </article>
+      <article class="film rv">
+        <div class="pic"><img src="images/poster-all-the-things.jpg" alt="All the Things I Wanted to Say – poster" loading="lazy"></div>
+        <h3>All the Things I Wanted to Say</h3>
+        <p>Directed by Asaf Goren</p>
+        <div class="tags"><span class="tag">Chelsea Film Festival 2022 · Grand Prix</span></div>
+      </article>
+      <article class="film rv">
+        <div class="pic"><img src="images/poster-elisha.jpg" alt="Elisha – poster" loading="lazy"></div>
+        <h3>Elisha</h3>
+        <p>Written &amp; directed by Noam Weizman · Ma'ale Film School</p>
+        <div class="tags"></div>
+      </article>
+      <article class="film rv">
+        <div class="pic"><img src="images/poster-communication.jpg" alt="Communication – poster" loading="lazy"></div>
+        <h3>Communication</h3>
+        <p>A short film by Itsik Zuarets · with Danny Herteanu</p>
+        <div class="tags"></div>
+      </article>
+      <article class="film rv">
+        <div class="pic"><img src="images/poster-remains-of-life.jpg" alt="Remains of Life – poster" loading="lazy"></div>
+        <h3>Remains of Life</h3>
+        <p>Feature · dir. Sevda Shishmanova · Bulgaria / Israel / Germany</p>
+        <div class="tags"><span class="tag">Coming soon</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <button class="lb x" aria-label="Close">&times;</button>
+  <button class="lb p" aria-label="Previous">&#8249;</button>
+  <img alt="">
+  <button class="lb n" aria-label="Next">&#8250;</button>
+  <div class="lb-count"></div>
+</div>
+
+<!-- WORK / RESUME -->
+<section class="work" id="work" data-dot="Resume">
+  <div class="wrap work-grid">
+    <div class="side rv">
+      <div class="tbox"><h2>My Work</h2></div>
+      <a href="#reels" class="btn">Watch showreel</a>
+      <a href="#contact" class="btn">Contact agent</a>
+      <a href="resume/Adam_Avidan_Resume_EN.pdf" class="btn" target="_blank" rel="noopener" download>Download resume · EN</a>
+      <a href="resume/Adam_Avidan_Resume_HE.pdf" class="btn" target="_blank" rel="noopener" download>Download resume · HE</a>
+    </div>
+    <div class="acc rv">
+      <details open>
+        <summary>Film &amp; TV</summary>
+        <ul>
+          <li><b>Tom's 2nd Suicide</b><span>Lead · dir. Karni Haneman</span></li>
+          <li><b>The Desert Between Us</b><span>Lead · dir. Itsik Zuarets</span></li>
+          <li><b>All the Things I Wanted to Say</b><span>dir. Asaf Goren · CFF Grand Prix</span></li>
+          <li><b>Remains of Life</b><span>Feature · dir. Sevda Shishmanova · Coming soon</span></li>
+          <li><b>Communication</b><span>Short · dir. Itsik Zuarets</span></li>
+          <li><b>Elisha</b><span>dir. Noam Weizman · Ma'ale</span></li>
+          <li><b>Coveted Delusions</b><span>dir. Eli Tubol</span></li>
+          <li><b>The Grave</b><span>Keshet 12 · dir. Omri Givon</span></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Theatre</summary>
+        <ul>
+          <li><b>Arrows – “Princess X”</b><span>dir. Matan Amsalem</span></li>
+          <li><b>The Odyssey</b><span>dir. Matan Amsalem</span></li>
+          <li><b>Three Sisters – Chekhov</b><span>dir. Yefim Rirenberg</span></li>
+          <li><b>As You Like It – Shakespeare</b><span>dir. Fabi Miohes</span></li>
+          <li><b>Games in the Backyard – Edna Mazi</b><span>dir. Riki Zelah</span></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Commercials</summary>
+        <ul>
+          <li><b>Hisense</b><span>Lead presenter</span></li>
+          <li><b>Bubble Dan</b><span></span></li>
+          <li><b>Crema Man</b><span></span></li>
+          <li><b>Teva</b><span></span></li>
+          <li><b>Get Package</b><span></span></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Training</summary>
+        <ul>
+          <li><b>Nissan Nativ Acting Studio</b><span></span></li>
+          <li><b>Ruthy Dyches</b><span>On-camera acting</span></li>
+          <li><b>High School Theater Major</b><span></span></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Profile</summary>
+        <ul>
+          <li><b>Age range</b><span>20 – 37</span></li>
+          <li><b>Height</b><span>175 cm</span></li>
+          <li><b>Weight</b><span>70 kg</span></li>
+          <li><b>Build</b><span>Athletic</span></li>
+          <li><b>Eyes / Hair</b><span>Green / Black</span></li>
+          <li><b>Languages</b><span>Hebrew, English</span></li>
+          <li><b>Skills</b><span>Skydiving, surfing</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact" data-dot="Contact">
+  <div class="stage">
+    <div class="photo rv"><img src="images/p04-bw-leather.jpg" alt="Adam Avidan – black and white portrait" loading="lazy"><div class="git">Get in touch</div></div>
+    <div class="cgrid">
+      <div class="rv">
+        <h3>Representation</h3>
+        <p><a href="https://www.litvin-agency.com/rep/%D7%90%D7%93%D7%9D-%D7%90%D7%91%D7%99%D7%93%D7%9F-Adam-Avidan" target="_blank" rel="noopener">Niv Eshet Cohen</a></p>
+        <p>30 Kalisher St., Tel Aviv 6525709</p>
+        <p><a href="mailto:daya@eshetcohen.com">daya@eshetcohen.com</a></p>
+        <h3 style="margin-top:38px">Direct</h3>
+        <p><a href="mailto:Adamavidan777@gmail.com">Adamavidan777@gmail.com</a></p>
+      </div>
+      <form id="form" class="rv">
+        <h3>Leave a message</h3>
+        <label for="f-name">Name *</label><input id="f-name" name="name" required>
+        <label for="f-email">Email *</label><input id="f-email" name="email" type="email" required>
+        <label for="f-sub">Subject</label><input id="f-sub" name="subject">
+        <label for="f-msg">Message</label><textarea id="f-msg" name="message" required></textarea>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© <span id="yr"></span> Adam Avidan</span>
+  <a href="#home">Back to top ↑</a>
+</footer>
+
+<script>
+/* ===== EDIT HERE ===== */
+const CONTACT_EMAIL = "Adamavidan777@gmail.com";
+// "Just Fun" videos – add YouTube links (or video files in videos/fun/) here.
+// Examples:
+//   { youtube: "https://youtu.be/XXXXXXXXXXX", title: "Behind the scenes" },
+//   { youtube: "https://youtube.com/shorts/XXXXXXXXXXX", title: "Short", vertical: true },
+//   { file: "videos/fun/my-clip.mp4", title: "My clip" },
+const FUN_VIDEOS = [
+];
+const GALLERY = [
+  "p07-alley-tank","p03-bw-tank","p14-striped","p17-arms-crossed","p02-tank-arms",
+  "p11-mustache-shirt","p06-alley-leather","p18-bw-finger","p15-bw-striped","p09-mustache-tank",
+  "p12-full-body","p05-leather","p19-bw-looking-down","p10-mustache-front","p16-headshot-clean",
+  "about","contact","hero"
+];
+/* ===================== */
+
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// hero loop: fade in once playing (photo stays as fallback)
+const loop = document.querySelector('.hero video.loop');
+if (loop) {
+  const show = () => { loop.classList.add('ready'); const ph = document.querySelector('.hero > img'); if (ph) setTimeout(() => ph.style.visibility = 'hidden', 1200); };
+  loop.addEventListener('playing', show);
+  if (loop.readyState >= 3) show();
+}
+
+// top bar
+const bar = document.getElementById('bar');
+const onScroll = () => bar.classList.toggle('solid', scrollY > innerHeight * 0.85);
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+document.getElementById('burger').onclick = () => bar.classList.toggle('open');
+document.querySelectorAll('#nav a, .quick a').forEach(a => a.addEventListener('click', () => bar.classList.remove('open')));
+
+// side dots + active nav
+const secs = [...document.querySelectorAll('section[data-dot]')];
+const dots = document.getElementById('dots');
+secs.forEach(s => dots.insertAdjacentHTML('beforeend', `<a href="#${s.id}" aria-label="${s.dataset.dot}"><span>${s.dataset.dot}</span></a>`));
+const spy = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const id = e.target.id;
+  dots.querySelectorAll('a').forEach(a => a.classList.toggle('on', a.hash === '#' + id));
+  document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.hash === '#' + id));
+  dots.classList.toggle('light', e.target.hasAttribute('data-light'));
+  dots.classList.toggle('hide', id === 'gallery');
+}), {rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s => spy.observe(s));
+
+// parallax on about bg
+const par = document.querySelector('[data-parallax]');
+addEventListener('scroll', () => {
+  const r = par.parentElement.getBoundingClientRect();
+  if (innerWidth > 900 && r.bottom > 0 && r.top < innerHeight) par.style.transform = `translateY(${Math.max(0,-r.top) * 0.12}px)`;
+}, {passive:true});
+
+// "Just Fun" grid
+const ytId = u => (u.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/) || [,u])[1];
+const funGrid = document.getElementById('funGrid');
+if (!funGrid) {} else if (FUN_VIDEOS.length) {
+  FUN_VIDEOS.forEach(v => {
+    const el = document.createElement('div'); el.className = 'reel' + (v.vertical ? ' vert' : '');
+    const vert = v.vertical ? ' vertical' : '';
+    if (v.youtube) {
+      const id = ytId(v.youtube);
+      el.innerHTML = `<div class="player${vert}" data-yt="${id}" role="button" aria-label="Play ${v.title||'video'}"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="${v.title||''}" loading="lazy"><div class="play"><svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg></div></div>`;
+    } else {
+      el.innerHTML = `<div class="player${vert}" style="cursor:default"><video src="${v.file}" controls playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video></div>`;
+    }
+    if (v.title) el.insertAdjacentHTML('beforeend', `<div class="label">${v.title}</div>`);
+    funGrid.appendChild(el);
+  });
+} else {
+  funGrid.innerHTML = '<div class="slot">Coming soon</div>'.repeat(5);
+}
+const funStep = () => (funGrid.firstElementChild?.offsetWidth || 300) + 18;
+if (funGrid) document.getElementById('funPrev').onclick = () => funGrid.scrollBy({left:-funStep()});
+if (funGrid) document.getElementById('funNext').onclick = () => funGrid.scrollBy({left: funStep()});
+
+// showreel players
+document.querySelectorAll('.player').forEach(p => p.addEventListener('click', () => {
+  if (p.querySelector('iframe,video')) return;
+  if (p.dataset.src) { p.insertAdjacentHTML('beforeend', `<video src="${p.dataset.src}" controls autoplay playsinline style="position:absolute;inset:0;width:100%;height:100%;background:#000;z-index:3"></video>`); return; }
+  if (!p.dataset.yt) return;
+  p.insertAdjacentHTML('beforeend', `<iframe src="https://www.youtube-nocookie.com/embed/${p.dataset.yt}?autoplay=1&rel=0&modestbranding=1" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen title="Showreel"></iframe>`);
+}));
+
+// gallery carousel + lightbox
+const track = document.getElementById('track');
+GALLERY.forEach((n, i) => {
+  const b = document.createElement('button');
+  b.innerHTML = `<img src="images/${n}-sm.jpg" alt="Adam Avidan – photo ${i+1}" loading="lazy">`;
+  b.onclick = () => { if (!dragged) open(i); };
+  track.appendChild(b);
+});
+const step = () => track.querySelector('button').offsetWidth + 22;
+document.getElementById('prev').onclick = () => track.scrollBy({left:-step(), behavior:'smooth'});
+document.getElementById('next').onclick = () => track.scrollBy({left: step(), behavior:'smooth'});
+// drag to scroll (desktop)
+let down=false, sx=0, sl=0, dragged=false;
+track.addEventListener('mousedown', e => {down=true; dragged=false; sx=e.pageX; sl=track.scrollLeft; track.style.scrollSnapType='none';});
+addEventListener('mouseup', () => {if(down){down=false; track.style.scrollSnapType=''; setTimeout(()=>dragged=false,0);}});
+track.addEventListener('mousemove', e => {if(!down) return; const d=e.pageX-sx; if(Math.abs(d)>5) dragged=true; track.scrollLeft = sl - d;});
+
+const lb = document.getElementById('lightbox'), lbImg = lb.querySelector('img'), lbCount = lb.querySelector('.lb-count');
+let cur = 0;
+function open(i){ cur=(i+GALLERY.length)%GALLERY.length; lbImg.src=`images/${GALLERY[cur]}.jpg`; lbCount.textContent=`${cur+1} / ${GALLERY.length}`; lb.classList.add('open'); }
+const close = () => lb.classList.remove('open');
+lb.querySelector('.x').onclick = close;
+lb.querySelector('.p').onclick = e => {e.stopPropagation(); open(cur-1);};
+lb.querySelector('.n').onclick = e => {e.stopPropagation(); open(cur+1);};
+lb.onclick = e => { if (e.target === lb) close(); };
+addEventListener('keydown', e => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key==='Escape') close(); if (e.key==='ArrowLeft') open(cur-1); if (e.key==='ArrowRight') open(cur+1);
+});
+
+// contact form -> opens email app (free, no server)
+document.getElementById('form').onsubmit = e => {
+  e.preventDefault();
+  const d = new FormData(e.target);
+  const body = `${d.get('message')}\n\n— ${d.get('name')} (${d.get('email')})`;
+  location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(d.get('subject') || 'Message from adamavidan.com')}&body=${encodeURIComponent(body)}`;
+};
+
+// reveal on scroll
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target);} }), {threshold:.12});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
