@@ -246,15 +246,14 @@ footer a{text-decoration:none;color:#fff}
 }
 @media (max-width:520px){.quick{gap:12px;position:static;transform:none;margin-left:auto;margin-right:14px}.quick a{font-size:.44rem;letter-spacing:.14em}.bar .soc{gap:12px}}
 @media (max-width:900px) and (orientation:portrait){
-  .hero{height:calc(64px + 112vw + 160px);min-height:0}
-  .hero > img,.hero video.loop{top:64px;bottom:auto;height:112vw;object-fit:cover;object-position:50% 40%;transform:none;animation:none}
-  .hero video.loop.ready{opacity:.9}
-  .hero > img{opacity:.9}
-  .hero::after{display:none}
-  .hero .name{left:7vw;right:auto;top:calc(64px + 112vw + 26px);bottom:auto;text-align:left}
+  .hero{height:100svh;min-height:560px}
+  .hero > img,.hero video.loop{inset:0;top:0;height:100%;object-fit:cover;object-position:50% 40%;transform:none;animation:none}
+  .hero video.loop.ready{opacity:.92}
+  .hero > img{opacity:.92}
+  .hero::after{display:block;background:linear-gradient(0deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 32%),linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 14%)}
+  .hero .name{left:7vw;right:auto;top:auto;bottom:9vh;text-align:left}
   .hero h1{font-size:clamp(2rem,11vw,3.2rem)}
   .hero .cue{display:none}
-}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 span,.hero .role{opacity:1;transform:none}}
 </style>
